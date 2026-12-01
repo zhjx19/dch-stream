@@ -54,8 +54,7 @@ Frozen teachers are loaded **offline** from `models/` (`local_files_only=True`,
 | Chinese-CLIP ViT-B/16 | `models/chinese-clip-vit-base-patch16` | ECom-Stream-CN |
 | Qwen2.5-VL-3B-Instruct | `models/Qwen2.5-VL-3B-Instruct` | annotation only (offline build step) |
 
-Runs are single-GPU (RTX 3070 Ti Laptop, 8 GB). Every runner takes `--seed`;
-seeds are **not** centralised (known rough edge — `common.py` would be the place).
+Runs are single-GPU (RTX 3070 Ti Laptop, 8 GB); every runner takes `--seed`.
 
 ## 3. Building the benchmarks (one-off, `code/00`–`code/14`)
 
@@ -82,8 +81,7 @@ python code\12_hash_baselines.py                      # random/PCA/ITQ/CCA -> ha
 python code\17_efficiency.py                          # -> efficiency.jsonl
 ```
 
-ECOM static config is the class code: `--hash-head logits --lam-rank 0.0
---text-field cn_name` (the pair loss must be off — see paper Sec. Method).
+ECOM static config: `--hash-head logits --lam-rank 0.0 --text-field cn_name`.
 
 ## 5. Streaming results (CI / DI)
 
@@ -110,20 +108,10 @@ python code\15_export_tables.py       # -> forgetting_long.csv, results_summary.
 | `tab:noise` (query-text robustness) | `30_query_noise.py` |
 | `fig:forgetting` | `15_export_tables.py` → `plot_forgetting.R` |
 | `fig:tsne` | `18_tsne_codes.py` → `plot_tsne.R` |
-| `fig:framework` | TikZ inside `main.tex` |
 | tie sensitivity (§) | `20_tie_robustness.py`, `31_tie_ci.py` |
-| tie-aware ECOM metric (review v5) | `58_export_tie_codes.ps1`, `59b_export_tie_codes_sweeps.ps1` (code export), `51_tie_aware_ap.py`, `59_tie_table.py` (fixed vs expected AP) |
+| tie-aware ECOM metric | `58_export_tie_codes.ps1`, `59b_export_tie_codes_sweeps.ps1` (code export), `51_tie_aware_ap.py`, `59_tie_table.py` (fixed vs expected AP) |
 
-Drivers: `19_run_cl_baselines.ps1` (M1), `21_run_m4_static.ps1` / `23_run_m4_m5.ps1`
-(M4 + M5a), `33_run_di_multi.ps1` (M6: DI multi-prototype replay, 3 seeds),
-`36_run_di_followups.ps1` (M8: DI replay-ratio sweep and DI ER/iCaRL baselines),
-`37_di_followups_analysis.py` (M8 analysis), `38_run_ewc_hilambda.ps1` (M9: EWC
-lambda ladder 500 -> 5e8 with the penalty-activity diagnostic),
-`39_run_der.ps1` / `40_run_der_beta.ps1` (DER and its beta sweep),
-`42_run_phase5_followups.ps1` (COCO bit series, ECOM 200-bit baselines, DI probe),
-`44_run_k_sweep.ps1` (`tab:k`), `47_run_ter_samples.ps1` (sample buffer vs
-prototype bank at equal bytes), `52_run_phaseD.ps1` / `52c_run_phaseD_sweep.ps1`
-(`tab:loss`, `tab:pairweight`).
+All drivers and their roles are listed in `code/README.md`.
 
 ## 6. Reproducibility contract
 

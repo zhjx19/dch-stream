@@ -4,17 +4,13 @@ Frozen encoders with balanced supervision and prototype replay for **streaming
 cross-modal hashing**, plus **ECom-Stream-CN**, a Chinese e-commerce streaming
 retrieval benchmark.
 
-This repository is the reproducibility package for the manuscript
-*DCH-Stream: Balanced Supervision and Prototype Replay for Streaming
-Cross-Modal Hashing with Frozen Encoders* (submitted to *Applied Sciences*).
+This repository contains the code and the experiment evidence for that paper.
 
 **What is included.** The full pipeline (`code/`) and the machine-readable
-results and run logs behind every table (`refine-logs/`). The manuscript sources
-and the compiled PDF are **not** part of the pre-acceptance release; they are
-added after the paper is accepted. Raw images, cached frozen features and model
-weights are **not** redistributed; they are rebuilt with `code/00`–`code/14` and
-the public teacher checkpoints listed below. The release is curated: only the
-runs cited by the final manuscript are kept, not the exploratory sweeps.
+results and run logs behind every table (`refine-logs/`). Raw images, cached
+frozen features and model weights are **not** redistributed; they are rebuilt
+with `code/00`–`code/14` and the public teacher checkpoints listed below. Only
+the runs cited by the manuscript are kept, not the exploratory sweeps.
 
 ## 1. Layout
 
@@ -129,22 +125,7 @@ lambda ladder 500 -> 5e8 with the penalty-activity diagnostic),
 prototype bank at equal bytes), `52_run_phaseD.ps1` / `52c_run_phaseD_sweep.ps1`
 (`tab:loss`, `tab:pairweight`).
 
-## 6. Manuscript
-
-The manuscript sources and the compiled PDF are intentionally not published
-before acceptance. After acceptance they are added under `paper/`:
-
-```
-paper/main.tex           generic article version (xelatex, 31 pages)
-paper/applsci/main.tex   MDPI Applied Sciences build (pdflatex, 27 pages)
-```
-
-The MDPI class files (`paper/applsci/Definitions/`) are the unmodified official
-template. The two Chinese strings are romanised as `shangpin` and
-`Shanghaojia Holland peas 55g` in the pdfLaTeX build; the benchmark release
-keeps the originals.
-
-## 7. Reproducibility contract
+## 6. Reproducibility contract
 
 * Metrics are validated against a brute-force reference (`05_metrics.py
   --self-test`); CPU and GPU paths agree to `1e-10`.
@@ -161,7 +142,7 @@ keeps the originals.
 
 Machine-readable evidence for every claim is indexed in `refine-logs/index.md`.
 
-## 8. Licence
+## 7. Licence
 
 Code and logs: MIT (see `LICENSE`). ECom-Stream-CN is derived from RPC and
 remains subject to CC BY-NC-SA 4.0 (non-commercial research use); MIRFLICKR-25K

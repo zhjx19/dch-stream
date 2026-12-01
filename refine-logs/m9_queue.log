@@ -1,0 +1,16 @@
+queue starting at 00:48:10
+start ewc_lam500000_s0 at 00:48:10
+start ewc_lam500000_s1 at 00:48:10
+start ewc_lam500000_s2 at 00:48:10
+batch done: ewc_lam500000_s0, ewc_lam500000_s1, ewc_lam500000_s2 at 00:50:50
+start ewc_lam5000000_s0 at 00:50:50
+start ewc_lam5000000_s1 at 00:50:51
+start ewc_lam5000000_s2 at 00:50:51
+batch done: ewc_lam5000000_s0, ewc_lam5000000_s1, ewc_lam5000000_s2 at 00:53:36
+start diag_lam500_s0 at 00:53:36
+start diag_lam5000_s0 at 00:53:36
+start diag_lam50000_s0 at 00:53:36
+batch done: diag_lam500_s0, diag_lam5000_s0, diag_lam50000_s0 at 00:56:19
+start diag_seqft_s0 at 00:56:19
+batch done: diag_seqft_s0 at 00:57:44
+M9 queue done at 00:57:44

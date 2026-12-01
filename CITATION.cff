@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or the ECom-Stream-CN benchmark, please cite the paper and this repository."
+title: "DCH-Stream: Balanced Supervision and Prototype Replay for Streaming Cross-Modal Hashing with Frozen Encoders"
+abstract: >-
+  Reference implementation and experiment logs for DCH-Stream, a streaming
+  cross-modal hashing pipeline built on frozen vision-language teachers, and
+  for ECom-Stream-CN, a Chinese e-commerce streaming retrieval benchmark.
+authors:
+  - family-names: Zhang
+    given-names: Jingxin
+    affiliation: "School of Basic Sciences, Harbin University of Commerce, Harbin, China"
+  - family-names: Qiu
+    given-names: Zeguo
+    affiliation: "School of Computer and Information Engineering, Harbin University of Commerce, Harbin, China"
+    email: qiuzg@hrbcu.edu.cn
+version: "1.0.0"
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/zhjx19/dch-stream"
+keywords:
+  - cross-modal retrieval
+  - cross-modal hashing
+  - continual learning
+  - streaming learning
+  - prototype replay
+  - benchmark

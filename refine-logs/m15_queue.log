@@ -1,0 +1,25 @@
+queue starting at 23:34:06, 18 jobs
+start k_mir_k1_s0 at 23:34:06
+start k_mir_k1_s1 at 23:34:06
+start k_mir_k1_s2 at 23:34:06
+start k_mir_k5_s0 at 23:34:06
+batch done at 23:43:15
+start k_mir_k5_s1 at 23:43:15
+start k_mir_k5_s2 at 23:43:15
+start k_mir_k20_s0 at 23:43:15
+start k_mir_k20_s1 at 23:43:15
+batch done at 23:53:10
+start k_mir_k20_s2 at 23:53:10
+start k_coco_k1_s0 at 23:53:10
+start k_coco_k1_s1 at 23:53:10
+start k_coco_k1_s2 at 23:53:10
+batch done at 23:58:46
+start k_coco_k5_s0 at 23:58:46
+start k_coco_k5_s1 at 23:58:46
+start k_coco_k5_s2 at 23:58:46
+start k_coco_k20_s0 at 23:58:46
+batch done at 00:09:07
+start k_coco_k20_s1 at 00:09:07
+start k_coco_k20_s2 at 00:09:07
+batch done at 00:15:13
+m15 queue done at 00:15:13

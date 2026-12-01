@@ -1,0 +1,60 @@
+# =====================================================================
+# DCH-Stream release repository
+#
+# Only artifacts that reproduce the final manuscript are tracked.
+# Raw data, cached features and local model weights are NOT included;
+# they are rebuilt with code/00-14 (see README.md).
+#
+# The patterns below form an allow-list: everything at the repository
+# root is ignored unless explicitly re-included.
+# =====================================================================
+
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CITATION.cff
+!/.zenodo.json
+!/requirements.txt
+!/code/
+# The manuscript sources and PDFs are deliberately not released before
+# acceptance; they are added to the repository after the paper is accepted.
+/paper/
+
+!/refine-logs/
+
+# --- refine-logs: evidence used by the final manuscript only
+/refine-logs/*
+!/refine-logs/index.md
+!/refine-logs/*.jsonl
+!/refine-logs/*.json
+!/refine-logs/*.csv
+!/refine-logs/repro/
+!/refine-logs/repro/**
+!/refine-logs/r4_codes/
+!/refine-logs/r4_codes/**
+!/refine-logs/m1_*.log
+!/refine-logs/m3_*.log
+!/refine-logs/m4_*static_s*.log
+!/refine-logs/m4_*restart_*.log
+!/refine-logs/m5_*.log
+!/refine-logs/m6_*.log
+!/refine-logs/m8_*.log
+!/refine-logs/m9_*.log
+!/refine-logs/m10_*.log
+!/refine-logs/m10b_*.log
+!/refine-logs/m11_*.log
+!/refine-logs/m15_*.log
+!/refine-logs/m15b_*.log
+!/refine-logs/m16_*.log
+!/refine-logs/p2b_*.log
+!/refine-logs/ter_*.log
+!/refine-logs/abl_crossmodal_off_s0.log
+!/refine-logs/verify_ecom_ours_s0.log
+!/refine-logs/freeze_*.log
+!/refine-logs/loss_*.log
+!/refine-logs/e4_pn_*.log
+!/refine-logs/r4_loss_*.log
+!/refine-logs/rr300_*.log
+!/refine-logs/tie_export_*.log
+!/refine-logs/mem_icarl10_*.log

@@ -1,0 +1,13 @@
+{
+  "device": "cuda",
+  "note": "teacher encode + adapter + hamming; see tab:efficiency",
+  "clip_image_ms_per_item": 7.0513,
+  "clip_text_ms_per_item": 1.5007,
+  "chineseclip_image_ms_per_item": 7.1494,
+  "chineseclip_text_ms_per_item": 3.0338,
+  "adapter_ms_per_item": 0.6597,
+  "ecom_cold_text_query_encode_ms": 3.693,
+  "ecom_cached_query_encode_ms": 0.6597,
+  "ecom_gallery_update_ms_per_item": 7.809,
+  "ecom_gallery_n": 11937
+}

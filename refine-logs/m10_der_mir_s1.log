@@ -1,0 +1,9 @@
+[2026-09-26] mir: 20015 items, 24 classes -> 6 CI tasks, sizes [4, 4, 3, 3, 3, 3]
+[2026-09-26]   task 0 (classes [7, 13, 20, 23]) done  per-unit mAP [0.8765]  elapsed 0.6 min
+[2026-09-26]   task 1 (classes [0, 1, 11, 19]) done  per-unit mAP [0.9, 0.8424]  elapsed 4.4 min
+[2026-09-26]   task 2 (classes [8, 12, 18]) done  per-unit mAP [0.8984, 0.8434, 0.8569]  elapsed 5.8 min
+[2026-09-26]   task 3 (classes [14, 16, 17]) done  per-unit mAP [0.89, 0.823, 0.7951, 0.9667]  elapsed 7.2 min
+[2026-09-26]   task 4 (classes [4, 9, 10]) done  per-unit mAP [0.878, 0.8206, 0.8176, 0.9681, 0.8778]  elapsed 9.9 min
+[2026-09-26]   task 5 (classes [3, 6, 21]) done  per-unit mAP [0.8777, 0.8112, 0.807, 0.9653, 0.8654, 0.9503]  elapsed 12.0 min
+[2026-09-26] mir/der: Avg mAP = 0.8795  Forgetting F = 0.0239
+[2026-09-26] appended to E:\Scientific-Research\qiu\refine-logs\continual.jsonl

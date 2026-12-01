@@ -1,0 +1,35 @@
+{
+  "mir": {
+    "global_pos_frac": 0.97137,
+    "mean_batch_pos_frac": 0.7607,
+    "mean_classes_in_batch": 17.83,
+    "example_task0": {
+      "batch": 512,
+      "classes_in_batch": 11,
+      "pos_pair_frac": 0.7649,
+      "neg_pair_frac": 0.2351
+    }
+  },
+  "coco": {
+    "global_pos_frac": 0.40389,
+    "mean_batch_pos_frac": 0.3489,
+    "mean_classes_in_batch": 52.6,
+    "example_task0": {
+      "batch": 381,
+      "classes_in_batch": 47,
+      "pos_pair_frac": 0.3339,
+      "neg_pair_frac": 0.6661
+    }
+  },
+  "ecom": {
+    "global_pos_frac": 0.00541,
+    "mean_batch_pos_frac": 0.1115,
+    "mean_classes_in_batch": 10.0,
+    "example_task0": {
+      "batch": 512,
+      "classes_in_batch": 10,
+      "pos_pair_frac": 0.108,
+      "neg_pair_frac": 0.892
+    }
+  }
+}

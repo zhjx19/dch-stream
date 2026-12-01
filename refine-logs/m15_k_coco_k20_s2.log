@@ -1,0 +1,13 @@
+[2026-09-28] coco: 122218 items, 80 classes -> 10 CI tasks, sizes [8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+[2026-09-28]   task 0 (classes [0, 3, 6, 17, 30, 61, 66, 71]) done  per-unit mAP [0.9444]  elapsed 1.1 min
+[2026-09-28]   task 1 (classes [9, 13, 18, 25, 36, 37, 38, 52]) done  per-unit mAP [0.9669, 0.8355]  elapsed 1.3 min
+[2026-09-28]   task 2 (classes [16, 19, 43, 45, 49, 62, 75, 79]) done  per-unit mAP [0.9669, 0.8353, 0.8151]  elapsed 1.8 min
+[2026-09-28]   task 3 (classes [5, 12, 31, 48, 54, 60, 63, 74]) done  per-unit mAP [0.965, 0.8288, 0.8103, 0.8672]  elapsed 2.1 min
+[2026-09-28]   task 4 (classes [22, 26, 28, 40, 41, 44, 51, 53]) done  per-unit mAP [0.9652, 0.8318, 0.768, 0.8365, 0.8137]  elapsed 2.7 min
+[2026-09-28]   task 5 (classes [8, 42, 58, 59, 67, 68, 73, 76]) done  per-unit mAP [0.9661, 0.8226, 0.7922, 0.833, 0.7709, 0.8507]  elapsed 3.0 min
+[2026-09-28]   task 6 (classes [14, 15, 24, 33, 35, 72, 77, 78]) done  per-unit mAP [0.9664, 0.7969, 0.7618, 0.8214, 0.773, 0.8016, 0.9135]  elapsed 3.4 min
+[2026-09-28]   task 7 (classes [1, 2, 23, 29, 34, 57, 69, 70]) done  per-unit mAP [0.9457, 0.756, 0.7467, 0.7532, 0.7618, 0.7906, 0.8173, 0.9021]  elapsed 3.9 min
+[2026-09-28]   task 8 (classes [4, 20, 47, 50, 55, 56, 64, 65]) done  per-unit mAP [0.9579, 0.7859, 0.745, 0.7796, 0.7506, 0.7825, 0.8271, 0.8754, 0.8911]  elapsed 4.4 min
+[2026-09-28]   task 9 (classes [7, 10, 11, 21, 27, 32, 39, 46]) done  per-unit mAP [0.9507, 0.7929, 0.7271, 0.7772, 0.7719, 0.7214, 0.8457, 0.851, 0.8531, 0.8685]  elapsed 4.9 min
+[2026-09-28] coco/ours: Avg mAP = 0.8160  Forgetting F = 0.0628
+[2026-09-28] appended to E:\Scientific-Research\qiu\refine-logs\continual.jsonl

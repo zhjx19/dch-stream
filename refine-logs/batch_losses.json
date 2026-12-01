@@ -1,0 +1,54 @@
+[
+  {
+    "dataset": "mir",
+    "bits": 64,
+    "batch": 512,
+    "published_objective": "pair + BCE",
+    "at_init": {
+      "L_pair_vv": 0.9899,
+      "L_pair_tt": 0.9953,
+      "L_pair_vt": 0.9987,
+      "L_pair_total": 2.9839,
+      "L_sem": 0.693,
+      "L_bal": 0.0195,
+      "L_quant": 1.8376,
+      "pos_pair_frac": 0.7649
+    },
+    "after_300_steps": {
+      "L_pair_vv": 0.2636,
+      "L_pair_tt": 0.2713,
+      "L_pair_vt": 0.2726,
+      "L_pair_total": 0.8075,
+      "L_sem": 0.0937,
+      "L_bal": 0.9316,
+      "L_quant": 11.9143,
+      "pos_pair_frac": 0.7649
+    }
+  },
+  {
+    "dataset": "ecom",
+    "bits": 200,
+    "batch": 512,
+    "published_objective": "BCE only",
+    "at_init": {
+      "L_pair_vv": 1.1431,
+      "L_pair_tt": 1.2367,
+      "L_pair_vt": 1.012,
+      "L_pair_total": 3.3918,
+      "L_sem": 0.7276,
+      "L_bal": 0.0786,
+      "L_quant": 1.2636,
+      "pos_pair_frac": 0.108
+    },
+    "after_300_steps": {
+      "L_pair_vv": 3.5127,
+      "L_pair_tt": 3.4883,
+      "L_pair_vt": 3.5007,
+      "L_pair_total": 10.5016,
+      "L_sem": 0.3155,
+      "L_bal": 1.9478,
+      "L_quant": 6.268,
+      "pos_pair_frac": 0.108
+    }
+  }
+]

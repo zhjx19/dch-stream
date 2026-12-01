@@ -1,0 +1,44 @@
+{
+  "runs": {
+    "class_code": [
+      0,
+      1,
+      2
+    ],
+    "pair_w200": [
+      0,
+      1,
+      2
+    ],
+    "icarl20": [
+      0,
+      1,
+      2
+    ]
+  },
+  "means": {
+    "class_code": 0.8968,
+    "pair_w200": 0.9415,
+    "icarl20": 0.8664
+  },
+  "pair_w200_minus_class_code": {
+    "mean": 0.0447,
+    "tasks_positive": 18,
+    "n_tasks": 20,
+    "ci95": [
+      0.024,
+      0.0666
+    ]
+  },
+  "class_code_minus_icarl20": {
+    "mean": 0.0305,
+    "tasks_positive": 20,
+    "n_tasks": 20,
+    "ci95": [
+      0.022,
+      0.0405
+    ]
+  },
+  "draws": 20000,
+  "rng_seed": 0
+}

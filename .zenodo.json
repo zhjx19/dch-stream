@@ -1,0 +1,33 @@
+{
+  "title": "DCH-Stream: Balanced Supervision and Prototype Replay for Streaming Cross-Modal Hashing with Frozen Encoders",
+  "upload_type": "software",
+  "description": "Reference implementation, experiment logs and reproduction manifests for DCH-Stream (streaming cross-modal hashing with frozen vision-language teachers) and for ECom-Stream-CN, a Chinese e-commerce streaming retrieval benchmark. Raw images, cached features and model weights are rebuilt from the scripts and are not redistributed.",
+  "publication_date": "2026-12-02",
+  "creators": [
+    {
+      "name": "Zhang, Jingxin",
+      "affiliation": "School of Basic Sciences, Harbin University of Commerce"
+    },
+    {
+      "name": "Qiu, Zeguo",
+      "affiliation": "School of Computer and Information Engineering, Harbin University of Commerce"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "cross-modal retrieval",
+    "cross-modal hashing",
+    "continual learning",
+    "streaming learning",
+    "prototype replay",
+    "benchmark"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zhjx19/dch-stream",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

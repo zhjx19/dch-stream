@@ -1,0 +1,11 @@
+[
+  {
+    "dataset": "coco",
+    "n_query": 5000,
+    "n_db": 117218,
+    "zero_image_feats": 0.0,
+    "I2T": 0.6404,
+    "T2I": 0.6231,
+    "mean": 0.6318
+  }
+]

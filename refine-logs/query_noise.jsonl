@@ -1,0 +1,1 @@
+{"dataset": "ecom", "encoder": "chineseclip", "metric": "T->I mAP@all (cosine)", "results": {"clean": 0.1148, "brand_drop": 0.0899, "half": 0.0839, "short": 0.0545, "drop30": 0.0753, "shuffle": 0.0629, "generic": 0.0076}}

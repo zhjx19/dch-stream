@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "mir",
+    "n_query": 2000,
+    "n_db": 18015,
+    "n_classes": 24,
+    "clip-raw_I2T": 0.5944,
+    "clip-raw_T2I": 0.6207,
+    "probe-cts_I2T": 0.7393,
+    "probe-cts_T2I": 0.7748,
+    "probe-bin_I2T": 0.6818,
+    "probe-bin_T2I": 0.6407
+  },
+  {
+    "dataset": "coco",
+    "n_query": 5000,
+    "n_db": 117218,
+    "n_classes": 80,
+    "clip-raw_I2T": 0.6404,
+    "clip-raw_T2I": 0.6231,
+    "probe-cts_I2T": 0.8236,
+    "probe-cts_T2I": 0.8393,
+    "probe-bin_I2T": 0.6241,
+    "probe-bin_T2I": 0.5927
+  }
+]

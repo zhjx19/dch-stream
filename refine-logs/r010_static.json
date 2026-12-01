@@ -1,0 +1,15 @@
+[
+  {
+    "dataset": "coco",
+    "bits": 16,
+    "train_seconds": 205.6,
+    "n_train": 10000,
+    "epochs": 300,
+    "hidden": 2048,
+    "tau": 0.07,
+    "I2T": 0.4753,
+    "T2I": 0.5107,
+    "mean": 0.493,
+    "active_bits": 16
+  }
+]

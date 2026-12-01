@@ -1,0 +1,444 @@
+[
+  {
+    "tag": "pw200",
+    "label": "pw200",
+    "n": 3,
+    "fixed": 0.9415,
+    "fixed_std": 0.006,
+    "expected": 0.9402,
+    "expected_std": 0.006,
+    "expected_per_seed": [
+      0.9453,
+      0.9336,
+      0.9416
+    ],
+    "delta": -0.0013,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "pw500",
+    "label": "pw500",
+    "n": 2,
+    "fixed": 0.9179,
+    "fixed_std": 0.0038,
+    "expected": 0.915,
+    "expected_std": 0.005,
+    "expected_per_seed": [
+      0.9115,
+      0.9186
+    ],
+    "delta": -0.0029,
+    "seeds": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "pw50",
+    "label": "pw50",
+    "n": 2,
+    "fixed": 0.9126,
+    "fixed_std": 0.0247,
+    "expected": 0.9116,
+    "expected_std": 0.0255,
+    "expected_per_seed": [
+      0.9296,
+      0.8936
+    ],
+    "delta": -0.001,
+    "seeds": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "er",
+    "label": "er",
+    "n": 3,
+    "fixed": 0.9172,
+    "fixed_std": 0.0011,
+    "expected": 0.9023,
+    "expected_std": 0.0017,
+    "expected_per_seed": [
+      0.9022,
+      0.904,
+      0.9006
+    ],
+    "delta": -0.0149,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "k20",
+    "label": "k20",
+    "n": 3,
+    "fixed": 0.9045,
+    "fixed_std": 0.002,
+    "expected": 0.8887,
+    "expected_std": 0.0015,
+    "expected_per_seed": [
+      0.887,
+      0.8899,
+      0.8893
+    ],
+    "delta": -0.0158,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "k10",
+    "label": "k10",
+    "n": 3,
+    "fixed": 0.8969,
+    "fixed_std": 0.0024,
+    "expected": 0.8802,
+    "expected_std": 0.002,
+    "expected_per_seed": [
+      0.8825,
+      0.8787,
+      0.8795
+    ],
+    "delta": -0.0166,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "k5",
+    "label": "k5",
+    "n": 3,
+    "fixed": 0.8883,
+    "fixed_std": 0.0018,
+    "expected": 0.8701,
+    "expected_std": 0.0034,
+    "expected_per_seed": [
+      0.8686,
+      0.874,
+      0.8678
+    ],
+    "delta": -0.0182,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "icarl20",
+    "label": "icarl20",
+    "n": 3,
+    "fixed": 0.8664,
+    "fixed_std": 0.0043,
+    "expected": 0.848,
+    "expected_std": 0.0039,
+    "expected_per_seed": [
+      0.8454,
+      0.846,
+      0.8525
+    ],
+    "delta": -0.0184,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "pw20",
+    "label": "pw20",
+    "n": 3,
+    "fixed": 0.8233,
+    "fixed_std": 0.0248,
+    "expected": 0.8209,
+    "expected_std": 0.0253,
+    "expected_per_seed": [
+      0.8382,
+      0.7919,
+      0.8327
+    ],
+    "delta": -0.0024,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "",
+    "label": "class mean",
+    "n": 3,
+    "fixed": 0.8189,
+    "fixed_std": 0.0061,
+    "expected": 0.7935,
+    "expected_std": 0.0068,
+    "expected_per_seed": [
+      0.8,
+      0.7865,
+      0.7939
+    ],
+    "delta": -0.0255,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "diag",
+    "label": "diag",
+    "n": 3,
+    "fixed": 0.8157,
+    "fixed_std": 0.005,
+    "expected": 0.7897,
+    "expected_std": 0.0057,
+    "expected_per_seed": [
+      0.7939,
+      0.7832,
+      0.7921
+    ],
+    "delta": -0.026,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "icarl10",
+    "label": "icarl10",
+    "n": 3,
+    "fixed": 0.7797,
+    "fixed_std": 0.0047,
+    "expected": 0.7493,
+    "expected_std": 0.0049,
+    "expected_per_seed": [
+      0.752,
+      0.7436,
+      0.7523
+    ],
+    "delta": -0.0304,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "pw5",
+    "label": "pw5",
+    "n": 2,
+    "fixed": 0.6581,
+    "fixed_std": 0.0292,
+    "expected": 0.6525,
+    "expected_std": 0.0282,
+    "expected_per_seed": [
+      0.6725,
+      0.6326
+    ],
+    "delta": -0.0055,
+    "seeds": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "freeze",
+    "label": "freeze",
+    "n": 3,
+    "fixed": 0.695,
+    "fixed_std": 0.0063,
+    "expected": 0.6502,
+    "expected_std": 0.0071,
+    "expected_per_seed": [
+      0.6565,
+      0.6425,
+      0.6515
+    ],
+    "delta": -0.0448,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "loss_pairbal",
+    "label": "loss_pairbal",
+    "n": 1,
+    "fixed": 0.4979,
+    "fixed_std": 0.0,
+    "expected": 0.4937,
+    "expected_std": 0.0,
+    "expected_per_seed": [
+      0.4937
+    ],
+    "delta": -0.0042,
+    "seeds": [
+      0
+    ]
+  },
+  {
+    "tag": "loss_pair",
+    "label": "loss_pair",
+    "n": 3,
+    "fixed": 0.4673,
+    "fixed_std": 0.0056,
+    "expected": 0.4642,
+    "expected_std": 0.0056,
+    "expected_per_seed": [
+      0.4698,
+      0.4587,
+      0.4642
+    ],
+    "delta": -0.0031,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "loss_pairbalquant",
+    "label": "loss_pairbalquant",
+    "n": 1,
+    "fixed": 0.3401,
+    "fixed_std": 0.0,
+    "expected": 0.3364,
+    "expected_std": 0.0,
+    "expected_per_seed": [
+      0.3364
+    ],
+    "delta": -0.0037,
+    "seeds": [
+      0
+    ]
+  },
+  {
+    "tag": "seqft",
+    "label": "seqft",
+    "n": 3,
+    "fixed": 0.2845,
+    "fixed_std": 0.0062,
+    "expected": 0.2139,
+    "expected_std": 0.0058,
+    "expected_per_seed": [
+      0.216,
+      0.2074,
+      0.2184
+    ],
+    "delta": -0.0706,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "ewc",
+    "label": "ewc",
+    "n": 3,
+    "fixed": 0.2841,
+    "fixed_std": 0.0082,
+    "expected": 0.2135,
+    "expected_std": 0.0078,
+    "expected_per_seed": [
+      0.216,
+      0.2047,
+      0.2197
+    ],
+    "delta": -0.0707,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "loss_balonly",
+    "label": "loss_balonly",
+    "n": 1,
+    "fixed": 0.2015,
+    "fixed_std": 0.0,
+    "expected": 0.197,
+    "expected_std": 0.0,
+    "expected_per_seed": [
+      0.197
+    ],
+    "delta": -0.0045,
+    "seeds": [
+      0
+    ]
+  },
+  {
+    "tag": "loss_quant",
+    "label": "loss_quant",
+    "n": 3,
+    "fixed": 0.2079,
+    "fixed_std": 0.01,
+    "expected": 0.1628,
+    "expected_std": 0.0093,
+    "expected_per_seed": [
+      0.1581,
+      0.1568,
+      0.1735
+    ],
+    "delta": -0.0451,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "der",
+    "label": "der",
+    "n": 3,
+    "fixed": 0.2658,
+    "fixed_std": 0.0029,
+    "expected": 0.1616,
+    "expected_std": 0.003,
+    "expected_per_seed": [
+      0.1629,
+      0.1582,
+      0.1638
+    ],
+    "delta": -0.1041,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "tag": "lwf",
+    "label": "lwf",
+    "n": 3,
+    "fixed": 0.2259,
+    "fixed_std": 0.0008,
+    "expected": 0.1307,
+    "expected_std": 0.0014,
+    "expected_per_seed": [
+      0.1323,
+      0.1296,
+      0.1301
+    ],
+    "delta": -0.0952,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  }
+]

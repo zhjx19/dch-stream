@@ -4,19 +4,22 @@ Frozen encoders with balanced supervision and prototype replay for **streaming
 cross-modal hashing**, plus **ECom-Stream-CN**, a Chinese e-commerce streaming
 retrieval benchmark.
 
-This repository contains the code and the experiment evidence for that paper.
+This repository contains the original code and experiment logs for that paper.
+The revised evaluation tables, derived checks and supporting scripts are in the
+companion `Supplementary-materials.zip`.
 
-**What is included.** The full pipeline (`code/`) and the machine-readable
-results and run logs behind every table (`refine-logs/`). Raw images, cached
+**What is included.** The original pipeline (`code/`) and the original
+machine-readable results and run logs (`refine-logs/`). Raw images, cached
 frozen features and model weights are **not** redistributed; they are rebuilt
-with `code/00`–`code/14` and the public teacher checkpoints listed below. Only
-the runs cited by the manuscript are kept, not the exploratory sweeps.
+with `code/00`–`code/14` and the public teacher checkpoints listed below.
+Superseded entries retained for provenance are flagged in
+`refine-logs/index.md`.
 
 ## 1. Layout
 
 ```
 code/            numbered pipeline (00 -> 60) + PowerShell drivers
-refine-logs/     results + logs used by the final paper (see refine-logs/index.md)
+refine-logs/     original results + logs, with revision notes (see refine-logs/index.md)
 requirements.txt exact environment (uv freeze)
 LICENSE          MIT (code and logs); RPC-derived data stays CC BY-NC-SA 4.0
 CITATION.cff     citation metadata
@@ -111,6 +114,11 @@ python code\15_export_tables.py       # -> forgetting_long.csv, results_summary.
 | tie sensitivity (§) | `20_tie_robustness.py`, `31_tie_ci.py` |
 | tie-aware ECOM metric | `58_export_tie_codes.ps1`, `59b_export_tie_codes_sweeps.ps1` (code export), `51_tie_aware_ap.py`, `59_tie_table.py` (fixed vs expected AP) |
 
+The artifact labels above refer to the original release. In the revised
+manuscript, Tables 5–8, 11–12 and A11 are supported by files under
+`review_probe/` in the supplement. Table 12 uses `DI.csv` and `DI_matrix.csv`,
+not the historical DI `A` arrays in `continual.jsonl`.
+
 All drivers and their roles are listed in `code/README.md`.
 
 ## 6. Reproducibility contract
@@ -125,10 +133,11 @@ All drivers and their roles are listed in `code/README.md`.
   these, so a pre-schema row can appear as a separate group. The corrected ECOM
   configuration is `--lam-rank 0.0 --text-field cn_name`; runs without it are
   invalid and are not used in the paper.
-* The release keeps only the runs cited by the final manuscript; exploratory
-  sweeps and superseded runs are not included.
+* The release keeps the original run logs; superseded entries retained for
+  historical traceability are flagged in `refine-logs/index.md`.
 
-Machine-readable evidence for every claim is indexed in `refine-logs/index.md`.
+The original machine-readable evidence is indexed in `refine-logs/index.md`;
+the revised evaluation files are described in the supplement's `README.md`.
 
 ## 7. Licence
 

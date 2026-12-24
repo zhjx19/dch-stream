@@ -1,15 +1,23 @@
 # `refine-logs/` evidence index
 
-Every number in `paper/main.tex` traces to a file here. Logs are append-only and
-were not rewritten; where a schema changed mid-project, the affected (invalid)
-rows are called out below.
+This index describes the original release; it is not a complete index of the
+revised manuscript. Files under `review_probe/` in the companion supplement
+support the revised evaluation tables, including Tables 5–8, 11–12 and A11.
+
+Logs are append-only and were not rewritten; where a schema changed
+mid-project, the affected rows are called out below.
+
+**Superseded DI aggregates.** The `A` arrays stored with `protocol="di"` rows in
+`continual.jsonl` are historical. The revised Table 12 uses `DI.csv`,
+`DI_matrix.csv` and `DI_text.csv` in the supplement. The per-domain `di_series`
+fields in `continual.jsonl` are the historical source for `DI_historical.csv`.
 
 ## Machine-readable results
 
 | file | contents | used by |
 |---|---|---|
 | `r010_static.jsonl` | static hashing runs (MIR/COCO/ECOM), all seeds | `tab:gate`, `tab:baselines` |
-| `continual.jsonl` | **primary** log: every CI/DI run (baselines, `ours`, ablations, multi-prototype) | `tab:ci`, `tab:replay`, `tab:textfield`, `tab:di`, `tab:ablation` |
+| `continual.jsonl` | **original** CI/DI log (baselines, `ours`, ablations, multi-prototype); DI `A` arrays superseded (see note above) | `tab:ci`, `tab:replay`, `tab:textfield`, `tab:ablation`; historical DI source |
 | `restart_probe.jsonl` | task-expert replay (`protocol=task_expert`), MIR/COCO/ECOM | `tab:ter` |
 | `hash_baselines.jsonl` | random / PCA / ITQ / CCA on frozen features | `tab:baselines` |
 | `tie_robustness.jsonl` | 10 random tie permutations per seed/direction | tie-sensitivity paragraph |
@@ -76,9 +84,9 @@ R010 (static gate), R014 (DI), R022 (efficiency). M1–M5 are the review items i
 
 ## Pointers
 
-* `index.md` (this file) is the entry point to every released result file.
-* Internal planning documents, early review rounds and superseded run logs were
-  removed from the release; the files kept here are the ones cited by the final
-  manuscript.
+* `index.md` (this file) describes the original release result files.
+* Internal planning documents and early review rounds were removed. Original DI
+  rows, including superseded aggregate `A` arrays, are retained in
+  `continual.jsonl` for historical traceability and are flagged above.
 * Backups referenced under "Known-invalid rows" (`*.bak`) are not part of the
   release.
